@@ -6,7 +6,7 @@ shopt -s expand_aliases
 NPROC=$(nproc)
 
 # https://git.kernel.org/pub/scm/git/git.git/
-export GIT_TAG=v2.56.0
+export GIT_TAG=v2.56.1
 # https://git.kernel.org/pub/scm/utils/dtc/dtc.git (latest)
 export DTC_TAG=v1.8.1
 # https://git.kernel.org/pub/scm/devel/sparse/sparse.git
